@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Techno Fest 2025</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .fest {
+            background-color: navy;
+            color: white;
+            padding: 15px;
+            font-size: large;
+        }
+        .fest a{
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 20px;
+            font-size: large;
+            height: 800px;
+            width: 100%;
+            background-image: url("college.webp");
+            background-size: cover;
+            background-position: center;
+            color: black;
+        }
+
+        #wel {
+            color: navy;
+        }
+
+        .about {
+            text-align: center;
+            font-size: large;
+            padding: 20px;
+        }
+        .about h2 {
+            color: navy;
+        }
+
+        .table {
+            padding: 20px;
+            margin: 20px;
+            border-radius: 15px;
+            font-size: large;
+        }
+        .table h2 {
+            text-align: center;
+            color: navy;
+        }
+        #header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .guest {
+            margin: 20px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .guest h2 {
+            color: navy;
+        }
+        .guest img {
+            width: 200px;
+            height: 200px;
+        }
+
+        .register {
+            background-color: lightcyan;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .register h2 {
+            color: navy;
+        }
+        .register input[type="text"] {
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid gray;
+            width: 300px;
+        }
+        #submit {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        #submit:hover {
+            background-color: teal;
+        }
+
+       .gallery-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.gallery-row div {
+    text-align: center;
+}
+
+.gallery-row img {
+    width: 200px;
+    height: 170px;
+    border-radius: 15px;
+    display: inline;
+    margin: 5px;
+}
+
+.gallery-row p {
+    margin-top: 8px;
+    font-weight: bold;
+    color: navy;
+}
+.image h2 {
+    text-align: center;
+    color: navy;
+}
+
+        #dj {
+            border-radius: 15px;
+        }
+
+        .contact {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .contact a {
+            color: lightcyan;
+        }
+        .table th, .table td {
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fest">
+        <h1>TechnoFest 2025</h1>
+        <ul>
+           <li><a href="#about">About</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+           <li><a href="#guest">Guest</a></li> 
+            <li><a href="#register">Register</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </div>
+
+    <div class="welcome">
+        <h1 id="wel">Welcome to TechnoFest 2025</h1>
+        <p>Experience innovation, culture, and fun at NCET Engineering College</p>
+    </div>
+
+    <div class="about" id="about">
+        <h2>About Fest</h2>
+        <p>
+            TechnoFest is an annual technology festival that brings together 
+            students, professionals, and enthusiasts to celebrate innovation and creativity. 
+            The event features hands-on workshops, expert talks, competitions, and exhibitions 
+            showcasing the latest advancements in technology. Participants have the opportunity 
+            to learn, collaborate, and network with industry leaders and peers.
+        </p>
+    </div>
+
+    <div class="table" id="schedule">
+        <h2>Event Schedule</h2>
+        <table border="1" width="100%">
+            <tr id="header">
+                <th>Day</th>
+                <th>Event</th>
+                <th>Time</th>
+            </tr>
+            <tr>
+                <td>Day 1</td>
+                <td>Coding Contest</td>
+                <td>10:00 AM</td>
+            </tr>
+            <tr>
+                <td>Day 2</td>
+                <td>Robotics Workshop</td>
+                <td>2:00 PM</td>
+            </tr>
+            <tr>
+                <td>Day 3</td>
+                <td>Tech Talks</td>
+                <td>11:00 AM</td>
+            </tr>
+            <tr>
+                <td>Day 4</td>
+                <td>Project Exhibition</td>
+                <td>3:00 PM</td>
+            </tr>
+            <tr>
+                <td>Day 5</td>
+                <td>Networking Session</td>
+                <td>1:00 PM</td>
+            </tr>
+            <tr>
+                <td>Day 6</td>
+                <td>Award Ceremony</td>
+                <td>5:00 PM</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="guest" id="guest">
+        <h2>Special Guest</h2>
+        <div>
+            <img src="tate.png" alt="Guest Speaker Image">
+            <h4>Dr. Andrew Tate</h4>
+            <p><q>CEO of Innovate Tech Pvt. Ltd</q></p>
+            <p>Keynote Topic: <i><q>Innovation and Future Technology</q></i></p>
+        </div>
+    </div>
+
+    <div class="register" id="register">
+        <h2>Register Now</h2>
+        <form>
+            <input type="text" name="firstname" placeholder="First name" required><br><br>
+            <input type="text" name="lastname" placeholder="Last name" required><br><br>
+
+            <p><strong>Select Events:</strong></p>
+            Coding Contest <input type="checkbox" name="coding"><br>
+            Robotics Workshop <input type="checkbox" name="robotics"><br>
+            Tech Talks <input type="checkbox" name="talks"><br>
+            <hr>
+            <p><strong>Preferred Track:</strong></p>
+            HTML <input type="radio" id="track_html" name="track" value="HTML">
+            CSS <input type="radio" id="track_css" name="track" value="CSS">
+            JavaScript <input type="radio" id="track_js" name="track" value="JavaScript"><br><br>
+
+            <input type="submit" value="Submit Register" id="submit">
+        </form>
+    </div>
+<div class="image" id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-row">
+        <div>
+            <img src="dancing.jpg" alt="Dancing Image">
+            <p>Dancing Event</p>
+        </div>
+        <div>
+            <img src="code.jpeg" alt="Coding Image">
+            <p>Coding Contest</p>
+        </div>
+        <div>
+            <img src="quiz.jpg" alt="Quiz Image">
+            <p>Quiz Competition</p>
+        </div>
+        <div>
+            <img src="dj.jpg" alt="DJ Image" id="dj">
+            <p>DJ Night</p>
+        </div>
+    </div>
+</div>
+
+
+    <div class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: technofest2025@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Address: Nagarjuna College of Engineering & Technology Beedaganahalli, Venkatagiri Kote, Post, Devanahalli, Bengaluru, Karnataka 562110</p>
+        <a href="https://ncet.co.in/" target="_blank">Visit Our College Website</a>
+    </div>
+
+</body>
+</html>
